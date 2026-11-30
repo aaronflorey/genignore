@@ -37,7 +37,7 @@ checksum = "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f"
 
 [[package]]
 name = "genignore-cli"
-version = "2.0.0"
+version = "2.1.0"
 dependencies = [
  "genignore-core",
  "genignore-detection",
@@ -49,7 +49,7 @@ dependencies = [
 
 [[package]]
 name = "genignore-core"
-version = "2.0.0"
+version = "2.1.0"
 dependencies = [
  "genignore-detection",
  "serde",
@@ -59,7 +59,7 @@ dependencies = [
 
 [[package]]
 name = "genignore-detection"
-version = "2.0.0"
+version = "2.1.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -346,15 +346,15 @@ checksum = "b4ac048d71ede7ee76d585517add45da530660ef4390e49b098733c6e897f254"
 
 [[package]]
 name = "usage-argv"
-version = "6.11.1"
+version = "7.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "669a2fcdc2d909c0858fcf190d6135dd9fb303da3497f1b9fea8592bb414d74c"
+checksum = "0680cd07fc24555ee52e775d5f7ca54967920dc13301a7c51d14c1ce588b20c5"
 
 [[package]]
 name = "usage-lib"
-version = "6.11.1"
+version = "7.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9fe60917b97f6948229e63d3cbc59cebd78afd00bfb5ff788933b942cca01b11"
+checksum = "9e644dea82644dda72c2401d752ce93eefc4b45ea260c2671f56ac7963a38584"
 dependencies = [
  "indexmap",
  "itertools",
